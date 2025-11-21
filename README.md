@@ -1,2 +1,2 @@
 # Smart-Healthcare-App
-Final year project 
+Final year project. Alternative file.  
